@@ -1,0 +1,11 @@
+name: extended_experiment
+train:
+  epochs: 3
+  batch_size: 64
+  lr: 0.0005
+  output_path: models/mnist_extended.pt
+
+embed:
+  docs_dir: data/docs
+  index_path: models/faiss_extended.index
+  model_name: all-MiniLM-L6-v2

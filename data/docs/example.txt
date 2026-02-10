@@ -1,0 +1,2 @@
+This is an example knowledge document for the RAG index.\nIt contains facts and examples that the retriever will return to augment model answers.\n
+You can add more .txt files to this folder to increase coverage.

@@ -1,0 +1,11 @@
+name: baseline_experiment
+train:
+  epochs: 1
+  batch_size: 128
+  lr: 0.001
+  output_path: models/mnist_baseline.pt
+
+embed:
+  docs_dir: data/docs
+  index_path: models/faiss_baseline.index
+  model_name: all-MiniLM-L6-v2

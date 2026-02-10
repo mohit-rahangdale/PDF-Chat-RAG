@@ -1,0 +1,11 @@
+torch>=2.0.0
+torchvision
+sentence-transformers
+faiss-cpu
+pyyaml
+fastapi
+uvicorn[standard]
+transformers
+pydantic
+pytest
+requests
